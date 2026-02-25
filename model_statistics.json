@@ -1,0 +1,245 @@
+{
+    "timestamp": "2026-01-13 23:01:35",
+    "model": "Temporal LSTM Bullying Detector",
+    "results": {
+        "bullying": {
+            "videos": [
+                {
+                    "video": "CaminandoEmpujon.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "bullying",
+                    "correct": true,
+                    "sequences": 370,
+                    "bullying_detected": 205,
+                    "avg_confidence": 0.6447071143098779,
+                    "accuracy": 0.5540540540540541
+                },
+                {
+                    "video": "CaminandoEmpujon_atras.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "bullying",
+                    "correct": true,
+                    "sequences": 460,
+                    "bullying_detected": 237,
+                    "avg_confidence": 0.6234489331426828,
+                    "accuracy": 0.5152173913043478
+                },
+                {
+                    "video": "CaminandoEmpujon_lateral.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "bullying",
+                    "correct": true,
+                    "sequences": 315,
+                    "bullying_detected": 212,
+                    "avg_confidence": 0.7805176964827947,
+                    "accuracy": 0.6730158730158731
+                },
+                {
+                    "video": "Cierre.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "bullying",
+                    "correct": true,
+                    "sequences": 459,
+                    "bullying_detected": 459,
+                    "avg_confidence": 0.9874105174297341,
+                    "accuracy": 1.0
+                },
+                {
+                    "video": "Cierre_lateral.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "bullying",
+                    "correct": true,
+                    "sequences": 499,
+                    "bullying_detected": 499,
+                    "avg_confidence": 0.9929937929333092,
+                    "accuracy": 1.0
+                },
+                {
+                    "video": "Cierre_lateral_atras.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "bullying",
+                    "correct": true,
+                    "sequences": 507,
+                    "bullying_detected": 507,
+                    "avg_confidence": 0.9943578956865465,
+                    "accuracy": 1.0
+                },
+                {
+                    "video": "EmpujonAgresivo.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "bullying",
+                    "correct": true,
+                    "sequences": 396,
+                    "bullying_detected": 257,
+                    "avg_confidence": 0.7316870061360826,
+                    "accuracy": 0.648989898989899
+                },
+                {
+                    "video": "EmpujonAgresivo_atras.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "normal",
+                    "correct": false,
+                    "sequences": 407,
+                    "bullying_detected": 37,
+                    "avg_confidence": 0.29202229498498855,
+                    "accuracy": 0.09090909090909091
+                },
+                {
+                    "video": "EmpujonAgresivo_lateral.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "normal",
+                    "correct": false,
+                    "sequences": 320,
+                    "bullying_detected": 100,
+                    "avg_confidence": 0.49259153539314865,
+                    "accuracy": 0.3125
+                },
+                {
+                    "video": "gancho.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "normal",
+                    "correct": false,
+                    "sequences": 231,
+                    "bullying_detected": 106,
+                    "avg_confidence": 0.609226042832131,
+                    "accuracy": 0.4588744588744589
+                },
+                {
+                    "video": "gancho_atras.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "normal",
+                    "correct": false,
+                    "sequences": 271,
+                    "bullying_detected": 55,
+                    "avg_confidence": 0.3572878795796215,
+                    "accuracy": 0.2029520295202952
+                },
+                {
+                    "video": "gancho_lateral.mp4",
+                    "true_label": "bullying",
+                    "predicted_label": "normal",
+                    "correct": false,
+                    "sequences": 227,
+                    "bullying_detected": 30,
+                    "avg_confidence": 0.36377133468436773,
+                    "accuracy": 0.13215859030837004
+                }
+            ],
+            "total": 12,
+            "correct": 7,
+            "incorrect": 5
+        },
+        "normal": {
+            "videos": [
+                {
+                    "video": "Abrazo.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 177,
+                    "bullying_detected": 0,
+                    "avg_confidence": 0.2142322776512911,
+                    "accuracy": 1.0
+                },
+                {
+                    "video": "Abrazo_atras.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 243,
+                    "bullying_detected": 26,
+                    "avg_confidence": 0.31671232708687647,
+                    "accuracy": 0.8930041152263375
+                },
+                {
+                    "video": "Abrazo_lateral.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 202,
+                    "bullying_detected": 0,
+                    "avg_confidence": 0.2741421017758917,
+                    "accuracy": 1.0
+                },
+                {
+                    "video": "Caminando.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 236,
+                    "bullying_detected": 71,
+                    "avg_confidence": 0.48311854336979027,
+                    "accuracy": 0.6991525423728814
+                },
+                {
+                    "video": "Caminando_atras.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 249,
+                    "bullying_detected": 37,
+                    "avg_confidence": 0.29033380477543336,
+                    "accuracy": 0.8514056224899599
+                },
+                {
+                    "video": "Caminando_lateral.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 176,
+                    "bullying_detected": 62,
+                    "avg_confidence": 0.5414821346375075,
+                    "accuracy": 0.6477272727272727
+                },
+                {
+                    "video": "Hablando.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 415,
+                    "bullying_detected": 0,
+                    "avg_confidence": 0.19457842542464474,
+                    "accuracy": 1.0
+                },
+                {
+                    "video": "Hablando_atras.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 385,
+                    "bullying_detected": 0,
+                    "avg_confidence": 0.15233849217365314,
+                    "accuracy": 1.0
+                },
+                {
+                    "video": "Hablando_lateral.mp4",
+                    "true_label": "normal",
+                    "predicted_label": "normal",
+                    "correct": true,
+                    "sequences": 292,
+                    "bullying_detected": 0,
+                    "avg_confidence": 0.16188421911776882,
+                    "accuracy": 1.0
+                }
+            ],
+            "total": 9,
+            "correct": 9,
+            "incorrect": 0
+        },
+        "overall": {
+            "total_videos": 21,
+            "accuracy": 76.19047619047619,
+            "precision": 100.0,
+            "recall": 58.333333333333336,
+            "sensitivity": 58.333333333333336,
+            "specificity": 100.0,
+            "f1_score": 73.6842105263158,
+            "confusion_matrix": {
+                "true_positives": 7,
+                "false_positives": 0,
+                "false_negatives": 5,
+                "true_negatives": 9
+            }
+        }
+    }
+}
